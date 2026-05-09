@@ -1,0 +1,223 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patrícia Cosméticos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#fff5f8;
+      color:#333;
+    }
+
+    header{
+      background:linear-gradient(135deg,#ff4f8b,#ff7aa8);
+      color:white;
+      padding:20px;
+      border-bottom-left-radius:30px;
+      border-bottom-right-radius:30px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .topo{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-family:'Playfair Display',serif;
+      font-size:32px;
+      font-weight:bold;
+    }
+
+    .slogan{
+      margin-top:5px;
+      font-size:14px;
+      opacity:0.9;
+    }
+
+    .banner{
+      margin-top:25px;
+      background:white;
+      border-radius:20px;
+      padding:25px;
+      color:#ff4f8b;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .banner h1{
+      font-size:28px;
+      margin-bottom:10px;
+    }
+
+    .banner p{
+      color:#666;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      background:#ff4f8b;
+      color:white;
+      padding:12px 22px;
+      border:none;
+      border-radius:30px;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e43f78;
+    }
+
+    .categorias{
+      padding:25px 20px;
+    }
+
+    .titulo{
+      font-size:22px;
+      margin-bottom:18px;
+      color:#ff4f8b;
+      font-weight:700;
+    }
+
+    .grid-categorias{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:15px;
+    }
+
+    .categoria{
+      background:white;
+      padding:20px;
+      border-radius:20px;
+      text-align:center;
+      box-shadow:0 5px 15px rgba(0,0,0,0.05);
+      font-weight:600;
+      color:#555;
+    }
+
+    .produtos{
+      padding:0 20px 30px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:18px;
+    }
+
+    .card{
+      background:white;
+      border-radius:22px;
+      padding:18px;
+      box-shadow:0 5px 18px rgba(0,0,0,0.06);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .produto-img{
+      width:100%;
+      height:160px;
+      background:linear-gradient(135deg,#ffd6e3,#ffc2d6);
+      border-radius:18px;
+      margin-bottom:15px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#ff4f8b;
+      font-size:20px;
+      font-weight:700;
+    }
+
+    .produto-nome{
+      font-weight:600;
+      margin-bottom:8px;
+    }
+
+    .preco{
+      color:#ff4f8b;
+      font-size:22px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    footer{
+      background:#ff4f8b;
+      color:white;
+      text-align:center;
+      padding:25px;
+      margin-top:30px;
+      border-top-left-radius:30px;
+      border-top-right-radius:30px;
+    }
+
+    @media(max-width:600px){
+      .banner h1{
+        font-size:22px;
+      }
+
+      .logo{
+        font-size:26px;
+      }
+    }
+  </style></head>
+<body><header>
+  <div class="topo">
+    <div>
+      <div class="logo">Patrícia Cosméticos</div>
+      <div class="slogan">Beleza • Autoestima • Confiança</div>
+    </div><div style="font-size:30px;">🛍️</div>
+
+  </div>  <div class="banner">
+    <h1>Realce sua beleza todos os dias ✨</h1>
+    <p>Produtos femininos com elegância, sofisticação e qualidade.</p>
+    <button class="btn">Ver Promoções</button>
+  </div>
+</header><section class="categorias">
+  <div class="titulo">Categorias</div>  <div class="grid-categorias">
+    <div class="categoria">💄 Maquiagem</div>
+    <div class="categoria">🌸 Perfumes</div>
+    <div class="categoria">🧴 Skincare</div>
+    <div class="categoria">✨ Cabelos</div>
+  </div>
+</section><section class="produtos">
+  <div class="titulo">Produtos em Destaque</div>  <div class="cards"><div class="card">
+  <div class="produto-img">Perfume</div>
+  <div class="produto-nome">La Vie Est Belle</div>
+  <div class="preco">R$ 199,90</div>
+  <button class="btn">Comprar</button>
+</div>
+
+<div class="card">
+  <div class="produto-img">Batom</div>
+  <div class="produto-nome">Batom Velvet Rose</div>
+  <div class="preco">R$ 39,90</div>
+  <button class="btn">Comprar</button>
+</div>
+
+<div class="card">
+  <div class="produto-img">Skincare</div>
+  <div class="produto-nome">Sérum Facial</div>
+  <div class="preco">R$ 89,90</div>
+  <button class="btn">Comprar</button>
+</div>
+
+  </div>
+</section><footer>
+  <h2>Patrícia Cosméticos</h2>
+  <p>Seu app feminino de beleza e autoestima.</p>
+</footer></body>
+</html>
